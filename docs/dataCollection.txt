@@ -1,0 +1,14 @@
+Here I am documenting where I got my data. 
+The 5 year window I wanted was 2018-2022.
+If looking at one year 2022 will be used I think.
+
+aqs.csv \\ https://www.epa.gov/hesc/rsig-related-downloadable-data-files#faqsd \\ AQS PM2.5, ds.input.aqs.pm25.2022.csv (46.6 MB)
+
+cmaq.pm25.2022 \\ https://www.epa.gov/hesc/rsig-related-downloadable-data-files#faqsd \\ (760 MB)
+
+LeukemiaIncidence.csv \\ https://statecancerprofiles.cancer.gov/incidencerates/index.php?statefips=00&areatype=county&cancer=090&race=00&sex=0&age=001&ruralurban=0&type=incd&sortVariableName=rate&sortOrder=default&output=0#results
+
+radon.csv \\ https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fwww.epa.gov%2Fsystem%2Ffiles%2Fdocuments%2F2024-05%2Fradon_zones-spreadsheet.xls&wdOrigin=BROWSELINK
+
+
+smoking.csv \\ https://data.cdc.gov/browse?category=500+Cities+%26+Places&q=smoking&sortBy=relevance&pageSize=20 \\ 
